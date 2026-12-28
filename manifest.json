@@ -1,0 +1,24 @@
+{
+  "channel": "github-raw-base64",
+  "base_url": "https://raw.githubusercontent.com/adwnhata2230-ux/jc02-ota/main/",
+  "devices": {
+    "xiaoafei": {
+      "version": "xiaoafei-v1.2+OTA",
+      "file_b64": "xiaoafei-v1.2-ota.bin.b64",
+      "sha256": "cac6be7ccda5c0759b4059c309a580c1e1f41632345554a66b6ca8c5b1d5048a",
+      "size": 3346432
+    },
+    "xiaoling": {
+      "version": "xiaoling-v1.0+OTA",
+      "file_b64": "xiaoling-v1.0-ota.bin.b64",
+      "sha256": "478635660686b0fa7c83875edf0d691dd8d0c62ee91174fde04dc91557902a51",
+      "size": 3346432
+    }
+  },
+  "safety": {
+    "only_upgrade": true,
+    "verify_sha256": true,
+    "write_inactive_slot": true,
+    "rollback_on_fail": true
+  }
+}
